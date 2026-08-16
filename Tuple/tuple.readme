@@ -1,0 +1,8 @@
+# tuple is an immutable sequence of elements 
+# list is a mutable sequence of elements
+
+# tuple - immutable
+# list = mutable
+
+# for creating a single valued tuple 
+# tup = (1,)

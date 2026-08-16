@@ -1,0 +1,8 @@
+// dictionary are key value pairs in python used to store these 
+// key value pairs in python 
+// they are unorder , mutable(changable) and donot allow duplicates keys
+
+we cannot make a key of list because it is mutable , 
+apart from that we can make a key of anythign apart from that , 
+
+for the value we can use the any datatype list tuple etc we can do that 
